@@ -1,0 +1,11 @@
+name: chess
+channels:
+  - conda-forge
+dependencies:
+  - c-compiler
+  - cmake>=3.31.6
+  - git      # CMake downloads the chess library with git
+  - make
+  - pkg-config
+  - sdl2
+  - pillow   # only needed to regenerate assets/ with assets/make_assets.py
